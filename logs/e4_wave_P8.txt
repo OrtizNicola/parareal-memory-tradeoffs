@@ -1,0 +1,1 @@
+P=   8 wave      c=1 K=  8 speedup= 0.72 efficiency=0.090 model=0.95 peak/rank=577.3 MB error=0.0e+00

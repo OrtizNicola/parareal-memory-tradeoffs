@@ -1,0 +1,1 @@
+P= 128 heat      c=1 K=  2 speedup= 2.91 efficiency=0.023 model=4.35 peak/rank=542.0 MB error=2.5e-10

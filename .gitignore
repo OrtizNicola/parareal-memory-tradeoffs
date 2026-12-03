@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.Rhistory
+.ipynb_checkpoints/
+.pytest_cache/
+__MACOSX/
+*.zip

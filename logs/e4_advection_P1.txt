@@ -1,0 +1,1 @@
+P=   1 advection c=1 K=  0 speedup= 1.00 efficiency=1.000 model=1.00 peak/rank=75.8 MB error=0.0e+00

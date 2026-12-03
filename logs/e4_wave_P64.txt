@@ -1,0 +1,1 @@
+P=  64 wave      c=1 K= 15 speedup= 0.58 efficiency=0.009 model=1.62 peak/rank=576.3 MB error=1.6e-09

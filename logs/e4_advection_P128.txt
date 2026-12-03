@@ -1,0 +1,1 @@
+P= 128 advection c=1 K=  4 speedup= 1.30 efficiency=0.010 model=3.09 peak/rank=134.4 MB error=1.5e-12

@@ -1,0 +1,14 @@
+heat   N=   2  predicted      3.5 MB  traced      5.5 MB  per-rank (direct)   270.2 MB
+heat   N=   4  predicted      6.5 MB  traced      8.5 MB  per-rank (direct)   270.2 MB
+heat   N=   8  predicted     12.5 MB  traced     14.5 MB  per-rank (direct)   270.2 MB
+heat   N=  16  predicted     24.5 MB  traced     26.5 MB  per-rank (direct)   270.2 MB
+heat   N=  32  predicted     48.5 MB  traced     50.5 MB  per-rank (direct)   270.2 MB
+heat   N=  64  predicted     96.5 MB  traced     98.5 MB  per-rank (direct)   270.2 MB
+heat   N= 128  predicted    192.5 MB  traced    194.6 MB  per-rank (direct)   270.2 MB
+wave   N=   2  predicted      7.0 MB  traced     11.0 MB  per-rank (direct)   259.3 MB
+wave   N=   4  predicted     13.0 MB  traced     17.0 MB  per-rank (direct)   259.3 MB
+wave   N=   8  predicted     25.0 MB  traced     29.0 MB  per-rank (direct)   259.3 MB
+wave   N=  16  predicted     49.0 MB  traced     53.0 MB  per-rank (direct)   259.3 MB
+wave   N=  32  predicted     97.0 MB  traced    101.0 MB  per-rank (direct)   259.3 MB
+wave   N=  64  predicted    193.0 MB  traced    197.0 MB  per-rank (direct)   259.3 MB
+wave   N= 128  predicted    385.0 MB  traced    389.1 MB  per-rank (direct)   259.3 MB

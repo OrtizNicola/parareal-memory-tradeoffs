@@ -1,0 +1,27 @@
+heat      coarse G                   c= 1  K=  2  K_inc=  3  error=1.90e-10  aggregate=  8653.8 MB
+heat      coarse G                   c= 2  K=  5  K_inc=  6  error=6.67e-11  aggregate=  5302.8 MB
+heat      coarse G + coarse storage  c= 2  K= 32  K_inc=  6  error=4.65e-04  aggregate=  5278.8 MB
+heat      coarse G                   c= 4  K=  9  K_inc= 10  error=1.52e-09  aggregate=  4548.3 MB
+heat      coarse G + coarse storage  c= 4  K= 32  K_inc= 10  error=1.40e-03  aggregate=  4518.3 MB
+heat      coarse G                   c= 8  K= 28  K_inc= 28  error=6.40e-09  aggregate=  4423.3 MB
+heat      coarse G + coarse storage  c= 8  K= 32  K_inc= 19  error=4.89e-03  aggregate=  4391.8 MB
+heat      coarse G                   c=16  K= 32  K_inc= 32  error=0.00e+00  aggregate=  4402.2 MB
+heat      coarse G + coarse storage  c=16  K= 32  K_inc= 31  error=2.02e-02  aggregate=  4370.3 MB
+advection coarse G                   c= 1  K=  6  K_inc=  7  error=2.90e-10  aggregate=  1140.1 MB
+advection coarse G                   c= 2  K=  8  K_inc=  9  error=3.62e-09  aggregate=   730.2 MB
+advection coarse G + coarse storage  c= 2  K= 32  K_inc=  9  error=4.66e-04  aggregate=   706.2 MB
+advection coarse G                   c= 4  K= 17  K_inc= 15  error=7.59e-09  aggregate=   628.3 MB
+advection coarse G + coarse storage  c= 4  K= 32  K_inc= 14  error=1.41e-03  aggregate=   598.3 MB
+advection coarse G                   c= 8  K= 32  K_inc= 32  error=0.00e+00  aggregate=   606.7 MB
+advection coarse G + coarse storage  c= 8  K= 32  K_inc= 22  error=4.90e-03  aggregate=   575.2 MB
+advection coarse G                   c=16  K= 32  K_inc= 32  error=0.00e+00  aggregate=   602.2 MB
+advection coarse G + coarse storage  c=16  K= 32  K_inc= 32  error=2.10e-02  aggregate=   570.3 MB
+wave      coarse G                   c= 1  K= 31  K_inc= 32  error=0.00e+00  aggregate=  7668.6 MB
+wave      coarse G                   c= 2  K= 32  K_inc= 32  error=0.00e+00  aggregate=  4656.4 MB
+wave      coarse G + coarse storage  c= 2  K= 32  K_inc= 30  error=7.70e-04  aggregate=  4608.4 MB
+wave      coarse G                   c= 4  K= 32  K_inc= 32  error=0.00e+00  aggregate=  3793.2 MB
+wave      coarse G + coarse storage  c= 4  K= 32  K_inc= 28  error=2.76e-03  aggregate=  3733.2 MB
+wave      coarse G                   c= 8  K= 32  K_inc= 32  error=0.00e+00  aggregate=  3682.5 MB
+wave      coarse G + coarse storage  c= 8  K= 32  K_inc= 29  error=1.27e-02  aggregate=  3619.5 MB
+wave      coarse G                   c=16  K= 32  K_inc= 32  error=0.00e+00  aggregate=  3657.6 MB
+wave      coarse G + coarse storage  c=16  K= 32  K_inc= 32  error=5.79e-02  aggregate=  3593.9 MB
