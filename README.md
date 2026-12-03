@@ -43,8 +43,8 @@ On Shaheen, copy the folder to `/scratch/$USER/pint/pint-experiments`, then:
 
 ```bash
 mkdir -p logs
-sbatch scripts/shaheen_serial.slurm   # E1 to E3 with --full
-sbatch scripts/shaheen_e4.slurm       # E4 with 1 to 128 ranks on one node
+sbatch scripts/shaheen_serial.slurm   
+sbatch scripts/shaheen_e4.slurm    
 ```
 
 ## Output
@@ -67,8 +67,7 @@ The results in this repo are the Shaheen III runs (`--full`). The console output
 
 - Fine propagator: Crank-Nicolson, several steps per slice. Coarse: one backward Euler step per slice.
 - E2 is 1D: K depends on the dimensionless numbers, not on the dimension. E1, E3, E4 are 2D, where the LU fill-in looks more like a real case.
-- The speedup bound S = 1/((K+1) cG/cF + K/N) is not a measurement. It ignores communication. It matches how `parareal_mpi.py` and `ex_parareal.c` run (a global reduction ends each iteration). Only E4 measures real speedup.
+- The speedup bound S = 1/((K+1) cG/cF + K/N) is just theory as it ignores communication. Only E4 measures real speedup.
 - K by error needs the sequential solution, so only an experiment can compute it. It is reported next to K_inc, the increment test a real run uses.
 - u0 is always stored exactly, also with lossy storage in E3.
-- Lossy coarse storage in E3 uses the L2 projection, so that storing an already stored state does not change it. With full weighting it would be smoothed again at every store.
 - E4 is parallel in time only. Space-time parallelism is explored in other project using petsc.
